@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@layer components {
+
+  /* Container form */
+  .form-layer {
+    @apply w-full max-w-md mx-auto p-8
+           bg-white
+           border border-gray-200
+           rounded-2xl
+           shadow-lg
+           flex flex-col
+           gap-10;
+  }
+
+  /* Title */
+  .text-title {
+    @apply text-3xl font-bold text-gray-800 text-center;
+  }
+
+  /* Input wrapper */
+  .form-input {
+    @apply relative;
+  }
+
+  /* Input field */
+  .form-input input {
+    @apply w-full min-h-14
+           border border-gray-300
+           rounded-lg
+           px-5 pt-6 pb-2
+           outline-none
+           transition
+           focus:border-blue-500;
+  }
+
+  /* Floating label */
+  .form-input label {
+    @apply absolute
+           left-4
+           top-3
+           text-sm
+           text-gray-500
+           bg-white
+           px-1
+           pointer-events-none
+           transition-all;
+  }
+
+  .form-input input:focus + label,
+  .form-input input:not(:placeholder-shown) + label {
+    @apply -top-2 text-xs text-blue-600;
+  }
+
+  /* Button */
+  .btn-primary {
+    @apply self-center
+           py-3
+           bg-blue-600
+           text-white
+           font-semibold
+           rounded-lg
+           shadow-md
+           transition
+           hover:bg-blue-700
+           active:scale-95;
+    } 
+    .btn-add {
+    @apply self-center
+           py-3
+           bg-green-500
+           text-white
+           font-semibold
+           rounded-lg
+           shadow-md
+           transition
+           hover:bg-green-600
+           active:scale-95;
+    } 
+}
